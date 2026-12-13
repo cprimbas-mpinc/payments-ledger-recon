@@ -1,0 +1,9 @@
+# Tolerances and control thresholds. Changes here are config changes, not code changes,
+# so they can be reviewed and approved separately.
+tolerances:
+  fx_rounding: 0.02        # max per-transaction variance treated as FX rounding (non-USD only)
+  batch_total: 0.05        # max variance for a batch/payout-level match
+  fuzzy_date_window_days: 3
+controls:
+  min_match_rate: 0.90     # share of processor transactions matched in any tier
+  max_ledger_duplicates: 0 # duplicate ledger postings tolerated before the control fails
